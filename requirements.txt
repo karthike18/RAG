@@ -1,0 +1,7 @@
+streamlit
+langchain
+chromadb
+pymupdf
+python-dotenv
+google-generativeai
+sentence-transformers
